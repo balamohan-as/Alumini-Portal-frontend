@@ -36,7 +36,7 @@ const HeroBanner = () => {
     <div 
       className="relative overflow-hidden text-white"
       style={{
-        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://digitallearning.eletsonline.com/wp-content/uploads/2019/06/Francis-Xavier-Engineering-College-FXEC.jpg")',
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80")',
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}
@@ -65,7 +65,7 @@ const HeroBanner = () => {
                   </Button>
                 </Link>
                 <Link to="/alumni">
-                  <Button size="lg" variant="outline" className="bg-white text-fx-purple hover:bg-white/10 transition-colors">
+                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 transition-colors">
                     Browse Alumni
                   </Button>
                 </Link>
@@ -78,7 +78,7 @@ const HeroBanner = () => {
                   </Button>
                 </Link>
                 <Link to="/alumni">
-                  <Button size="lg" variant="outline" className="bg-white text-fx-purple hover:bg-white/10 transition-colors">
+                  <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 transition-colors">
                     Browse Alumni
                   </Button>
                 </Link>
