@@ -36,7 +36,7 @@ const HeroBanner = () => {
     <div 
       className="relative overflow-hidden text-white"
       style={{
-        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80")',
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://www.francisxavier.ac.in/cs-content/themes/fxec/images/clg-res.jpeg")',
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}

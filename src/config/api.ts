@@ -1,6 +1,6 @@
 // API Configuration with environment variables
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
-export const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://alumini-portal-backend-pgx4.onrender.com';
+export const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'https://alumini-portal-backend-pgx4.onrender.com';
 
 // Additional API endpoints
 export const API_ENDPOINTS = {
